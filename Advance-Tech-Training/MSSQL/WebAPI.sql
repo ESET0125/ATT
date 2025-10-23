@@ -1,0 +1,7 @@
+SELECT TOP (1000) [Id]
+      ,[Username]
+      ,[PasswordHash]
+      ,[RefreshToken]
+      ,[RefreshTokenExpiry]
+      ,[Roles]
+  FROM [AuthWebAppDb].[dbo].[Users]

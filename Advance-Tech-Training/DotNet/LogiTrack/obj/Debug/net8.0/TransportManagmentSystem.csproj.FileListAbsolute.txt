@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\bin\Debug\net8.0\TransportManagmentSystem.exe
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\bin\Debug\net8.0\TransportManagmentSystem.deps.json
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\bin\Debug\net8.0\TransportManagmentSystem.runtimeconfig.json
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\bin\Debug\net8.0\TransportManagmentSystem.dll
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\bin\Debug\net8.0\TransportManagmentSystem.pdb
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\TransportManagmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\TransportManagmentSystem.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\TransportManagmentSystem.AssemblyInfo.cs
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\TransportManagmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\TransportManagmentSystem.dll
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\refint\TransportManagmentSystem.dll
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\TransportManagmentSystem.pdb
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\TransportManagmentSystem.genruntimeconfig.cache
+C:\Users\HP\Desktop\Advance-Tech-Training\DotNet\LogiTrack\obj\Debug\net8.0\ref\TransportManagmentSystem.dll
