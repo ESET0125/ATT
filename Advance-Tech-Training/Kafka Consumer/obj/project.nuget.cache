@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "05SOBL2DTXY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HP\\Desktop\\ATT\\Advance-Tech-Training\\Kafka Consumer\\Kafka Consumer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HP\\.nuget\\packages\\confluent.kafka\\2.12.0\\confluent.kafka.2.12.0.nupkg.sha512",
+    "C:\\Users\\HP\\.nuget\\packages\\librdkafka.redist\\2.12.0\\librdkafka.redist.2.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}

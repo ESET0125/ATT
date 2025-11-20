@@ -1,6 +1,6 @@
 create database bucket3sql;
 use bucket3sql;
-
+-- create Arries table with columns(ArriesID, ConsumerID,
 CREATE TABLE [User](  
   UserId         BIGINT IDENTITY PRIMARY KEY,  
   Username       NVARCHAR(100) NOT NULL UNIQUE,  
@@ -14,13 +14,13 @@ CREATE TABLE [User](
 
 
  
-CREATE TABLE OrgUnit (
+CREATE TABLE OrgUnit (/////////////
   OrgUnitId INT IDENTITY PRIMARY KEY,
   Type VARCHAR(20) NOT NULL CHECK (Type IN ('Zone','Substation','Feeder','DTR')),
   Name NVARCHAR(100) NOT NULL,
   ParentId INT NULL REFERENCES OrgUnit(OrgUnitId)-----
 );
-INSERT INTO OrgUnit (Type, Name, ParentId) VALUES
+INSERT INTO OrgUnit (Type, Name, ParentId) VALUES  -- Zone/substation/Feeder/DTR
 ('Zone', 'North Zone', NULL),
 ('Substation', 'Main Substation', 1),
 ('Substation', 'East Substation', 1),  
@@ -80,7 +80,7 @@ INSERT INTO TariffSlab (TariffId, FromKwh, ToKwh, RatePerKwh) VALUES
 select * from TariffSlab;
  
 CREATE TABLE Consumer (
-  ConsumerId BIGINT IDENTITY PRIMARY KEY,
+  ConsumerId BIGINT IDENTITY(1,1) PRIMARY KEY,
   Name NVARCHAR(200) NOT NULL,
   Address NVARCHAR(500) NULL,
   Phone NVARCHAR(30) NULL,
